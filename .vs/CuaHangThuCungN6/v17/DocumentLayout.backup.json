@@ -1,0 +1,432 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|c:\\users\\msi\\source\\repos\\cuahangthucungn6\\hub\\emailbaseduseridprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|solutionrelative:hub\\emailbaseduseridprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|c:\\users\\msi\\source\\repos\\cuahangthucungn6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|c:\\users\\msi\\source\\repos\\cuahangthucungn6\\hub\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|solutionrelative:hub\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|c:\\users\\msi\\source\\repos\\cuahangthucungn6\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|c:\\users\\msi\\source\\repos\\cuahangthucungn6\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|c:\\users\\msi\\source\\repos\\cuahangthucungn6\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|c:\\users\\msi\\source\\repos\\cuahangthucungn6\\controllers\\messagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|solutionrelative:controllers\\messagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251016203608_AddMessageTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20251016203608_AddMessageTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|c:\\users\\msi\\source\\repos\\cuahangthucungn6\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251016203050_AddMessageTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20251016203050_AddMessageTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|c:\\users\\msi\\source\\repos\\cuahangthucungn6\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|solutionrelative:models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|c:\\users\\msi\\source\\repos\\cuahangthucungn6\\controllers\\petscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|solutionrelative:controllers\\petscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|c:\\users\\msi\\source\\repos\\cuahangthucungn6\\models\\pet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|solutionrelative:models\\pet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|c:\\users\\msi\\source\\repos\\cuahangthucungn6\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|c:\\users\\msi\\source\\repos\\cuahangthucungn6\\controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|solutionrelative:controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|c:\\users\\msi\\source\\repos\\cuahangthucungn6\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014205545_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20251014205545_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014205136_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20251014205136_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014204936_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20251014204936_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014204848_InitialLogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20251014204848_InitialLogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014204819_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20251014204819_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014204603_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20251014204603_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014204533_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20251014204533_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014200708_InitialUs\u1EBB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20251014200708_InitialUs\u1EBB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|c:\\users\\msi\\source\\repos\\cuahangthucungn6\\migrations\\20251014222246_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CDB023-7DFD-42C8-9254-ABD12B866A53}|CuaHangThuCungN6.csproj|solutionrelative:migrations\\20251014222246_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmailBasedUserIdProvider.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Hub\\EmailBasedUserIdProvider.cs",
+              "RelativeDocumentMoniker": "Hub\\EmailBasedUserIdProvider.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Hub\\EmailBasedUserIdProvider.cs",
+              "RelativeToolTip": "Hub\\EmailBasedUserIdProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T23:37:44.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:56:10.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAmwJ8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:56:11.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:49:41.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20251016203608_AddMessageTable.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251016203608_AddMessageTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251016203608_AddMessageTable.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251016203608_AddMessageTable.cs",
+              "RelativeToolTip": "Migrations\\20251016203608_AddMessageTable.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T20:36:08.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAFUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:59:33.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAiwEQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T21:12:04.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Hub\\ChatHub.cs",
+              "RelativeDocumentMoniker": "Hub\\ChatHub.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Hub\\ChatHub.cs",
+              "RelativeToolTip": "Hub\\ChatHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T20:33:33.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Message.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Models\\Message.cs",
+              "RelativeDocumentMoniker": "Models\\Message.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Models\\Message.cs",
+              "RelativeToolTip": "Models\\Message.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T20:29:15.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20251016203050_AddMessageTable.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251016203050_AddMessageTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251016203050_AddMessageTable.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251016203050_AddMessageTable.cs",
+              "RelativeToolTip": "Migrations\\20251016203050_AddMessageTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T20:30:50.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MessageController.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Controllers\\MessageController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MessageController.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Controllers\\MessageController.cs",
+              "RelativeToolTip": "Controllers\\MessageController.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAkwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T20:32:20.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:50:34.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Pet.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Models\\Pet.cs",
+              "RelativeDocumentMoniker": "Models\\Pet.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Models\\Pet.cs",
+              "RelativeToolTip": "Models\\Pet.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAowBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:56:09.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PetsController.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Controllers\\PetsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PetsController.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Controllers\\PetsController.cs",
+              "RelativeToolTip": "Controllers\\PetsController.cs",
+              "ViewState": "AgIAANkAAAAAAAAAAAAAANkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:56:12.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20251014222246_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014222246_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251014222246_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014222246_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20251014222246_InitialCreate.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T22:22:46.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UploadController.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Controllers\\UploadController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UploadController.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Controllers\\UploadController.cs",
+              "RelativeToolTip": "Controllers\\UploadController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:56:12.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20251014204936_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014204936_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251014204936_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014204936_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20251014204936_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T20:49:36.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20251014205136_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014205136_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251014205136_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014205136_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20251014205136_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T20:51:37.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20251014205545_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014205545_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251014205545_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014205545_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20251014205545_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T20:55:46.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-14T19:59:33.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20251014204848_InitialLogin.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014204848_InitialLogin.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251014204848_InitialLogin.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014204848_InitialLogin.cs",
+              "RelativeToolTip": "Migrations\\20251014204848_InitialLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T20:48:49.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20251014204819_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014204819_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251014204819_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014204819_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20251014204819_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T20:48:20.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20251014204603_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014204603_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251014204603_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014204603_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20251014204603_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T20:46:04.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20251014204533_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014204533_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251014204533_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014204533_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20251014204533_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T20:45:33.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20251014200708_InitialUs\u1EBB.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014200708_InitialUs\u1EBB.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251014200708_InitialUs\u1EBB.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\CuaHangThuCungN6\\Migrations\\20251014200708_InitialUs\u1EBB.cs",
+              "RelativeToolTip": "Migrations\\20251014200708_InitialUs\u1EBB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T20:07:08.908Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

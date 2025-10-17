@@ -1,0 +1,6 @@
+@CuaHangThuCungN6_HostAddress = http://localhost:5172
+
+GET {{CuaHangThuCungN6_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
